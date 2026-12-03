@@ -1,27 +1,27 @@
 class Kannadi < Formula
   desc "Convert Kannada documents in legacy fonts such as Nudi to Unicode, and back"
   homepage "https://github.com/openkannada/kannadi"
-  license any_of: ["MIT", "Apache-2.0"]
+  license all_of: [{ any_of: ["MIT", "Apache-2.0"] }, "CC-BY-SA-4.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/openkannada/kannadi/releases/download/v0.1.0/kannadi-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "d6951ba960906ccfbe3bd42dbea8c5dbc66ebc2572e49fa13acbcd5c923b4f57"
+      url "https://github.com/openkannada/kannadi/releases/download/v0.2.0/kannadi-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "22e1b2e56ec267abc2aa87bf279a67f54f211f817173bd2bb9a8a3b1d80c6f65"
     end
     on_intel do
-      url "https://github.com/openkannada/kannadi/releases/download/v0.1.0/kannadi-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "e67bec2fcfd879f9c70bb10d9b2e81ead5b098121df019406a6235ff6fcbb897"
+      url "https://github.com/openkannada/kannadi/releases/download/v0.2.0/kannadi-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "46105a0c41d9fdbe727314eb4ed02062212d82e32059b8b2cfcf642b82bf2105"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/openkannada/kannadi/releases/download/v0.1.0/kannadi-cli-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "87baa3044189457c896a91ad5475f4841a3cb3628e36f85f6bfd42da814bd0ed"
+      url "https://github.com/openkannada/kannadi/releases/download/v0.2.0/kannadi-cli-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "04a5142664007338d8703ac29121a90c152c2429a5bd3bdd8fca04755b684009"
     end
     on_intel do
-      url "https://github.com/openkannada/kannadi/releases/download/v0.1.0/kannadi-cli-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "103b6bfdf25413b3e4a69595b679ca1d087673cc4022562993e1b801e7222899"
+      url "https://github.com/openkannada/kannadi/releases/download/v0.2.0/kannadi-cli-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "b8ed826238e8c0efca07cf4631131ec62370d539a00c66ffa9bd60885a19f2b2"
     end
   end
 
